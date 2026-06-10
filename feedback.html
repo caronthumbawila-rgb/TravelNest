@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1>TravelNest</h1>
+
+        <div class="hamburger" id="hamburger">
+            ☰
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explorer.html">Explorer</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li><a href="generator.html">Generator</a></li>
+            <li><a href="mood.html">Travel Mood</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="feedback">
+    <h1>Feedback Support</h1>
+
+    <form id="feedbackForm">
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <textarea id="message" placeholder="Message" required></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="confirmation"></p>
+</section>
+
+<section class="faq">
+    <button class="accordion">What is TravelNest?</button>
+    <div class="panel">
+        <p>A travel planning website for all your future Trips.</p>
+    </div>
+
+    <button class="accordion">Can I save trips?</button>
+    <div class="panel">
+        <p>Yes, You can.</p>
+    </div>
+
+    <button class="accordion">Can I explore destinations by continent?</button>
+    <div class="panel">
+        <p>Yes, We allow users to filter and explore destinations by continent to make trip planning easier.</p>
+    </div>
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h2>TravelNest</h2>
+
+            <p>
+                Explore beautiful destinations and plan your dream trips with ease.
+            </p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Pages</h3>
+
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explorer.html">Explorer</a></li>
+                <li><a href="budget.html">Budget</a></li>
+                <li><a href="generator.html">Generator</a></li>
+                <li><a href="mood.html">Travel Mood</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h3>Newsletter</h3>
+
+            <input type="email" placeholder="Enter your email">
+
+            <button>
+                Subscribe
+            </button>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+           2026 TravelNest | All Rights Reserved
+        </p>
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

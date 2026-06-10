@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1>TravelNest</h1>
+
+        <div class="hamburger" id="hamburger">
+            ☰
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explorer.html">Explorer</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li><a href="generator.html">Generator</a></li>
+            <li><a href="mood.html">Travel Mood</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="budget-form">
+    <h1>Trip Budget Planner</h1>
+
+    <input type="text" id="destination" placeholder="Destination">
+    <input type="number" id="days" placeholder="Number of Days">
+    <input type="number" id="dailyBudget" placeholder="Daily Budget">
+
+    <button onclick="calculateBudget()">Calculate</button>
+
+    <div id="budgetResult"></div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h2>TravelNest</h2>
+
+            <p>
+                Explore beautiful destinations and plan your dream trips with ease.
+            </p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Pages</h3>
+
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explorer.html">Explorer</a></li>
+                <li><a href="budget.html">Budget</a></li>
+                <li><a href="generator.html">Generator</a></li>
+                <li><a href="mood.html">Travel Mood</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h3>Newsletter</h3>
+
+            <input type="email" placeholder="Enter your email">
+
+            <button>
+                Subscribe
+            </button>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            2026 TravelNest | All Rights Reserved
+        </p>
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

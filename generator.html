@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Trip Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1>TravelNest</h1>
+
+        <div class="hamburger" id="hamburger">
+            ☰
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explorer.html">Explorer</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li><a href="generator.html">Generator</a></li>
+            <li><a href="mood.html">Travel Mood</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="generator">
+    <h1>Random Trip Generator</h1>
+
+    <select id="travelType">
+        <option value="adventure">Adventure</option>
+        <option value="relaxation">Relaxation</option>
+        <option value="cultural">Cultural</option>
+    </select>
+
+    <select id="budgetRange">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+    </select>
+
+    <button onclick="generateTrip()">Generate</button>
+
+    <h2 id="tripResult">Loading trip result...</h2>
+
+    <button onclick="saveWishlist()">Save To Wishlist</button>
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h2>TravelNest</h2>
+
+            <p>
+                Explore beautiful destinations and plan your dream trips with ease.
+            </p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Pages</h3>
+
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explorer.html">Explorer</a></li>
+                <li><a href="budget.html">Budget</a></li>
+                <li><a href="generator.html">Generator</a></li>
+                <li><a href="mood.html">Travel Mood</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h3>Newsletter</h3>
+
+            <input type="email" placeholder="Enter your email">
+
+            <button>
+                Subscribe
+            </button>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            2026 TravelNest | All Rights Reserved
+        </p>
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

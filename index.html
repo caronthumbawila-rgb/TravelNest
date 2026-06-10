@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelNest</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.png">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1>TravelNest</h1>
+
+        <div class="hamburger" id="hamburger">
+            ☰
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explorer.html">Explorer</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li><a href="generator.html">Generator</a></li>
+            <li><a href="mood.html">Travel Mood</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2 id="quote">Explore The World</h2>
+        <p>Plan your dream trip easily with TravelNest.</p>
+        <button class="hero-button" onclick="window.location.href='explorer.html'">Start Exploring</button>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+        <div class="hero-image-frame">
+            <img src="https://cdn.create.vista.com/api/media/small/50795665/stock-photo-wooden-boat-on-lake"
+                 alt="Scenic travel destination">
+        </div>
+    </div>
+</section>
+
+<section class="destination-day">
+
+    <h2>Destination Of The Day</h2>
+
+    <div class="destination-card">
+
+        <img id="destinationImage"
+             src="images.jpg"
+             alt="Destination Image">
+
+        <h3 id="destinationName">Loading destination...</h3>
+
+        <p id="destinationText"></p>
+
+    </div>
+
+</section>
+
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h2>TravelNest</h2>
+
+            <p>
+                Explore beautiful destinations and plan your dream trips with ease.
+            </p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Pages</h3>
+
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explorer.html">Explorer</a></li>
+                <li><a href="budget.html">Budget</a></li>
+                <li><a href="generator.html">Generator</a></li>
+                <li><a href="mood.html">Travel Mood</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </div>
+    
+        <div class="footer-box">
+            <h3>Newsletter</h3>
+
+            <input type="email" placeholder="Enter your email">
+
+            <button>
+                Subscribe
+            </button>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            2026 TravelNest | All Rights Reserved
+        </p>
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
